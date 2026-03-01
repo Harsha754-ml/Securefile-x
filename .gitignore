@@ -1,0 +1,14 @@
+# Binaries
+*.exe
+*.o
+SecureFileX
+bin/
+build/
+
+# Outputs
+encrypted_output.png
+decrypted_output.png
+
+# IDEs
+.vscode/
+.idea/
